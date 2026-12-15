@@ -1,0 +1,23 @@
+{
+  "name": "@obey/worker-sdk",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@discordjs/builders": "^1.11.0",
+    "@discordjs/rest": "^2.4.0",
+    "discord-api-types": "^0.38.0",
+    "nats": "^2.29.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  }
+}
